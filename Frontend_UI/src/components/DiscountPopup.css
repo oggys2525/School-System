@@ -1,0 +1,294 @@
+/* DiscountPopup CSS styling - IT School */
+
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(10, 25, 47, 0.75);
+  backdrop-filter: blur(8px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  animation: fadeIn 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.popup-card {
+  background: linear-gradient(135deg, #ffffff 0%, #f7f9fc 100%);
+  width: 90%;
+  max-width: 500px;
+  border-radius: 24px;
+  box-shadow: 0 25px 50px -12px rgba(15, 43, 92, 0.4), 
+              0 0 0 1px rgba(255, 255, 255, 0.8) inset;
+  position: relative;
+  overflow: hidden;
+  animation: scaleUp 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+  border: 1px solid rgba(15, 43, 92, 0.1);
+}
+
+.popup-close-btn {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: rgba(15, 43, 92, 0.05);
+  border: none;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  color: var(--primary-color);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  z-index: 10;
+}
+
+.popup-close-btn:hover {
+  background-color: #e53e3e;
+  color: var(--white);
+  transform: rotate(90deg);
+}
+
+/* Header Accent */
+.popup-header-accent {
+  background: linear-gradient(90deg, var(--primary-color) 0%, var(--primary-dark) 100%);
+  color: var(--accent-color);
+  text-align: center;
+  padding: 10px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.sparkle-icon {
+  animation: pulse 1.5s infinite alternate;
+}
+
+/* Body Content */
+.popup-body {
+  padding: 30px 25px 25px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Badge styling */
+.discount-badge-circle {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #ff4d4d 0%, #cc0000 100%);
+  color: var(--white);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Outfit', sans-serif;
+  box-shadow: 0 8px 20px rgba(204, 0, 0, 0.3);
+  margin-bottom: 20px;
+  border: 4px solid var(--white);
+  transform: scale(1);
+  animation: heartbeat 2s infinite ease-in-out;
+}
+
+.discount-pct {
+  font-size: 26px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.discount-off {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+/* Titles */
+.popup-title-kh {
+  font-family: 'Kantumruy Pro', sans-serif;
+  color: #cc0000;
+  font-size: 22px;
+  font-weight: 700;
+  margin: 0 0 5px 0;
+}
+
+.popup-title-en {
+  color: var(--primary-dark);
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin: 0 0 15px 0;
+}
+
+/* Descriptions */
+.popup-description-kh {
+  font-family: 'Kantumruy Pro', sans-serif;
+  color: var(--text-dark);
+  font-size: 13px;
+  line-height: 1.6;
+  margin: 0 0 8px 0;
+  font-weight: 500;
+}
+
+.popup-description-en {
+  color: var(--text-muted);
+  font-size: 12px;
+  line-height: 1.5;
+  margin: 0 0 20px 0;
+}
+
+/* Detail Points */
+.popup-details {
+  width: 100%;
+  background-color: var(--bg-light);
+  border-radius: 12px;
+  padding: 12px;
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  border: 1px dashed rgba(15, 43, 92, 0.15);
+}
+
+.detail-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 12px;
+  color: var(--text-dark);
+}
+
+.detail-icon {
+  color: var(--primary-color);
+}
+
+/* Promo Code container */
+.promo-code-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: rgba(242, 169, 0, 0.1);
+  padding: 6px 16px;
+  border-radius: 50px;
+  margin-bottom: 25px;
+  border: 1px solid rgba(242, 169, 0, 0.3);
+}
+
+.promo-label {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--primary-color);
+  letter-spacing: 0.5px;
+}
+
+.promo-code {
+  font-size: 15px;
+  font-weight: 800;
+  color: #c48a00;
+  letter-spacing: 1px;
+}
+
+/* Actions */
+.popup-actions {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: 10px;
+}
+
+.popup-btn-primary {
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-dark) 100%);
+  color: var(--white);
+  border: none;
+  padding: 14px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(15, 43, 92, 0.3);
+}
+
+.popup-btn-primary:hover {
+  background: linear-gradient(135deg, var(--accent-color) 0%, #c48a00 100%);
+  color: var(--primary-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(242, 169, 0, 0.4);
+}
+
+.popup-btn-secondary {
+  background: none;
+  border: 1px solid rgba(15, 43, 92, 0.2);
+  color: var(--text-muted);
+  padding: 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.popup-btn-secondary:hover {
+  background-color: rgba(15, 43, 92, 0.05);
+  color: var(--primary-color);
+}
+
+/* Keyframe Animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes scaleUp {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes heartbeat {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.06); }
+  100% { transform: scale(1); }
+}
+
+@keyframes pulse {
+  from { opacity: 0.6; }
+  to { opacity: 1; }
+}
+
+@media (max-width: 480px) {
+  .popup-card {
+    border-radius: 16px;
+  }
+  .popup-body {
+    padding: 25px 15px 15px;
+  }
+  .popup-title-kh {
+    font-size: 18px;
+  }
+  .discount-badge-circle {
+    width: 75px;
+    height: 75px;
+  }
+  .discount-pct {
+    font-size: 20px;
+  }
+}

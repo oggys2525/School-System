@@ -1,0 +1,150 @@
+/* Global CSS variables & design tokens - IT School */
+@import url('https://fonts.googleapis.com/css2?family=Kantumruy+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Outfit:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+  /* Color Palette (Deep Academic Blue & White with Golden highlights) */
+  --primary-color: #0f2b5c;      /* Royal blue matching BBU main theme */
+  --primary-dark: #071735;       /* Dark Navy for header top-bar and text */
+  --primary-light: #18428c;      /* Light Blue for buttons and hover items */
+  --accent-color: #f2a900;       /* Golden Yellow for active borders & accents */
+  --accent-hover: #d49500;       /* Secondary gold for button hover states */
+  
+  --white: #ffffff;
+  --bg-light: #f5f8fc;           /* Subtle blue-gray tint background */
+  --bg-card: #ffffff;
+  --border-light: rgba(15, 43, 92, 0.08);
+
+  /* Typography Colors */
+  --text-dark: #1f2d40;
+  --text-muted: #627285;
+  --text-light: #ffffff;
+
+  /* Custom Transitions & Shadow system */
+  --transition-smooth: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+  --shadow-sm: 0 2px 8px rgba(15, 43, 92, 0.04);
+  --shadow-md: 0 8px 20px rgba(15, 43, 92, 0.08);
+  --shadow-lg: 0 15px 30px rgba(15, 43, 92, 0.12);
+}
+
+/* CSS Resets & Setup */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+  font-family: 'Outfit', 'Kantumruy Pro', sans-serif;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Container Utility */
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Common Section Layouts */
+.section-padding {
+  padding: 60px 0;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.section-title-kh {
+  font-family: 'Kantumruy Pro', sans-serif;
+  color: var(--primary-color);
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 5px;
+  position: relative;
+  display: inline-block;
+}
+
+.section-title-kh::after {
+  content: '';
+  position: absolute;
+  bottom: -8px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60px;
+  height: 3px;
+  background-color: var(--accent-color);
+  border-radius: 2px;
+}
+
+.section-title-en {
+  color: var(--text-muted);
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  margin-top: 10px;
+}
+
+/* Link Resets */
+a {
+  color: var(--primary-color);
+  text-decoration: none;
+}
+
+/* Form Styles */
+button, input, select, textarea {
+  font-family: inherit;
+}
+
+/* Utility Animations */
+.hover-lift {
+  transition: var(--transition-smooth);
+}
+
+.hover-lift:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-lg);
+}
+
+/* Responsive Grid Systems */
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+@media (max-width: 992px) {
+  .grid-3, .grid-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 576px) {
+  .grid-2, .grid-3, .grid-4 {
+    grid-template-columns: 1fr;
+  }
+  .section-padding {
+    padding: 40px 0;
+  }
+  .section-title-kh {
+    font-size: 22px;
+  }
+}
