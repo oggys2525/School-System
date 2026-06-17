@@ -1,0 +1,144 @@
+/* IT Programs Page specific styles */
+
+.program-card {
+  background-color: var(--white);
+  border-radius: 16px;
+  border: 1px solid var(--border-light);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  text-align: left;
+}
+
+.program-card-header {
+  padding: 25px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  border-bottom: 1px solid rgba(0,0,0,0.05);
+  background-color: rgba(15, 43, 92, 0.01);
+}
+
+.program-icon-wrapper {
+  background-color: rgba(15, 43, 92, 0.08);
+  color: var(--primary-color);
+  width: 50px;
+  height: 50px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.program-title-block {
+  display: flex;
+  flex-direction: column;
+}
+
+.program-title-block .prog-kh {
+  font-family: 'Kantumruy Pro', sans-serif;
+  color: var(--primary-dark);
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.program-title-block .prog-en {
+  color: var(--text-muted);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.program-card-body {
+  padding: 25px;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.prog-desc-kh {
+  font-family: 'Kantumruy Pro', sans-serif;
+  font-size: 13px;
+  color: var(--text-dark);
+  line-height: 1.6;
+}
+
+.prog-desc-en {
+  font-size: 12px;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+.program-tools {
+  margin-top: 5px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.program-tools strong {
+  font-size: 11px;
+  color: var(--primary-color);
+}
+
+.tools-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.tool-tag {
+  background-color: var(--bg-light);
+  color: var(--primary-color);
+  border: 1px solid rgba(15, 43, 92, 0.08);
+  padding: 3px 10px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.program-card-footer {
+  padding: 20px 25px;
+  border-top: 1px solid rgba(0,0,0,0.05);
+  background-color: var(--bg-light);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.footer-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.meta-info {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.price-highlight {
+  color: #c48a00 !important;
+  font-weight: 800 !important;
+  font-size: 14px !important;
+}
+
+.enroll-btn {
+  background-color: var(--primary-color);
+  color: var(--white);
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.enroll-btn:hover {
+  background-color: var(--accent-color);
+  color: var(--primary-dark);
+}

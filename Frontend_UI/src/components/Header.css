@@ -1,0 +1,554 @@
+/* Header CSS styling - IT School */
+
+.school-header {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  position: relative;
+  z-index: 100;
+  font-family: 'Outfit', 'Kantumruy Pro', sans-serif;
+}
+
+/* 1. TOP BAR STYLING */
+.top-bar {
+  background-color: var(--primary-dark);
+  color: var(--text-light);
+  padding: 8px 0;
+  font-size: 13px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.top-bar-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.contact-info {
+  display: flex;
+  gap: 20px;
+}
+
+.contact-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.contact-item a {
+  color: var(--text-light);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.contact-item a:hover {
+  color: var(--accent-color);
+}
+
+.top-utilities {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.social-links {
+  display: flex;
+  gap: 12px;
+}
+
+.social-links a {
+  color: rgba(255, 255, 255, 0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.1);
+  transition: all 0.3s ease;
+}
+
+.social-links a:hover {
+  color: var(--primary-dark);
+  background-color: var(--accent-color);
+  transform: translateY(-2px);
+}
+
+.language-selector {
+  display: flex;
+  gap: 6px;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 2px;
+  border-radius: 4px;
+}
+
+.lang-btn {
+  background: none;
+  border: none;
+  color: rgba(255, 255, 255, 0.7);
+  padding: 4px 8px;
+  font-size: 11px;
+  cursor: pointer;
+  border-radius: 3px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.lang-btn span {
+  display: inline-block;
+}
+
+.lang-btn.active {
+  background-color: var(--accent-color);
+  color: var(--primary-dark);
+  font-weight: 700;
+}
+
+/* 2. MIDDLE LOGO BAR STYLING */
+.logo-bar {
+  background-color: var(--white);
+  padding: 15px 0;
+  border-bottom: 3px solid var(--accent-color);
+}
+
+.logo-bar-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo-branding {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  cursor: pointer;
+}
+
+.logo-icon-wrapper {
+  background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+  color: var(--accent-color);
+  width: 60px;
+  height: 60px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 10px rgba(15, 43, 92, 0.2);
+  transition: transform 0.3s ease;
+}
+
+.logo-branding:hover .logo-icon-wrapper {
+  transform: scale(1.05) rotate(3deg);
+}
+
+.logo-icon {
+  animation: float 3s ease-in-out infinite;
+}
+
+.logo-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.logo-title-kh {
+  font-family: 'Kantumruy Pro', Arial, sans-serif;
+  color: var(--primary-color);
+  font-size: 24px;
+  font-weight: 700;
+  margin: 0;
+  line-height: 1.2;
+  letter-spacing: 0.5px;
+  text-shadow: 0.5px 0.5px 0 rgba(0,0,0,0.05);
+}
+
+.logo-title-en {
+  color: var(--primary-dark);
+  font-size: 18px;
+  font-weight: 800;
+  margin: 0;
+  letter-spacing: 1.5px;
+  line-height: 1;
+}
+
+.logo-sub {
+  color: var(--text-muted);
+  font-size: 11px;
+  margin-top: 4px;
+  font-weight: 400;
+  letter-spacing: 0.2px;
+}
+
+.header-badge {
+  display: flex;
+  align-items: center;
+}
+
+.badge-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background-color: var(--bg-light);
+  border-left: 4px solid var(--primary-color);
+  padding: 8px 16px;
+  border-radius: 4px;
+}
+
+.badge-number {
+  font-size: 32px;
+  font-weight: 800;
+  color: var(--primary-color);
+  line-height: 1;
+}
+
+.badge-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-dark);
+  line-height: 1.3;
+}
+
+/* 3. STICKY NAV BAR STYLING */
+.nav-bar {
+  background-color: var(--primary-color);
+  position: sticky;
+  top: 0;
+  z-index: 90;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 50px;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+.nav-links li {
+  height: 100%;
+}
+
+.nav-btn {
+  background: none;
+  border: none;
+  color: rgba(255, 255, 255, 0.9);
+  padding: 0 20px;
+  height: 100%;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.nav-btn:hover {
+  color: var(--white);
+  background-color: var(--primary-dark);
+}
+
+.nav-btn.active {
+  color: var(--accent-color);
+  background-color: var(--primary-dark);
+}
+
+.nav-btn.active::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background-color: var(--accent-color);
+}
+
+.portal-button-wrapper {
+  display: flex;
+  align-items: center;
+  height: 100%;
+}
+
+.portal-nav-btn {
+  background-color: var(--accent-color);
+  color: var(--primary-dark);
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-weight: 700;
+  font-size: 13px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 5px rgba(242, 169, 0, 0.3);
+}
+
+.portal-nav-btn:hover {
+  background-color: var(--white);
+  color: var(--primary-color);
+  transform: translateY(-1px);
+}
+
+.portal-nav-btn.portal-active {
+  background-color: var(--white);
+  color: var(--primary-color);
+  border: 1px solid var(--accent-color);
+}
+
+/* MOBILE TOGGLE BUTTON */
+.mobile-menu-toggle {
+  background: none;
+  border: none;
+  color: var(--white);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+  border-radius: 4px;
+  transition: background-color 0.3s;
+}
+
+.mobile-menu-toggle:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* 4. MOBILE NAVIGATION DROPDOWN STYLING */
+.mobile-nav {
+  background-color: var(--primary-dark);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  display: none;
+}
+
+.mobile-nav ul {
+  list-style: none;
+  padding: 10px 0;
+  margin: 0;
+}
+
+.mobile-nav-btn {
+  width: 100%;
+  text-align: left;
+  background: none;
+  border: none;
+  color: rgba(255, 255, 255, 0.8);
+  padding: 12px 20px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  display: block;
+  transition: all 0.3s;
+}
+
+.mobile-nav-btn:hover,
+.mobile-nav-btn.active {
+  color: var(--accent-color);
+  background-color: rgba(255, 255, 255, 0.05);
+  padding-left: 28px;
+}
+
+.portal-highlight {
+  color: var(--primary-dark) !important;
+  background-color: var(--accent-color) !important;
+  border-radius: 4px;
+  margin: 8px 15px;
+  width: calc(100% - 30px);
+  text-align: center;
+}
+
+.portal-highlight:hover {
+  background-color: var(--white) !important;
+  color: var(--primary-color) !important;
+}
+
+/* Animations */
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-3px); }
+  100% { transform: translateY(0px); }
+}
+
+/* RESPONSIVE UTILITIES */
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.show-mobile {
+  display: none;
+}
+
+/* Breakpoints */
+@media (max-width: 992px) {
+  .hide-tablet {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .hide-mobile {
+    display: none !important;
+  }
+  .show-mobile {
+    display: flex;
+  }
+  .mobile-nav {
+    display: block;
+  }
+  .logo-bar {
+    padding: 10px 0;
+  }
+  .logo-icon-wrapper {
+    width: 50px;
+    height: 50px;
+  }
+  .logo-title-kh {
+    font-size: 20px;
+  }
+  .logo-title-en {
+    font-size: 15px;
+  }
+}
+
+/* ==========================================================================
+   AUTO-SLIDING BANNER STYLING
+   ========================================================================== */
+.slider-wrapper {
+  width: 100%;
+  background-color: var(--primary-dark);
+}
+
+.slider-container {
+  width: 100%;
+  height: 480px;
+  max-height: 60vh;
+  position: relative;
+  overflow: hidden;
+  box-shadow: inset 0 -10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.slide {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  transition: opacity 0.8s ease-in-out;
+  z-index: 1;
+}
+
+.slide-active {
+  opacity: 1;
+  z-index: 2;
+}
+
+.slide-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Slider Controls */
+.slider-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(15, 43, 92, 0.4);
+  backdrop-filter: blur(4px);
+  color: var(--white);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  transition: all 0.3s ease;
+}
+
+.slider-btn:hover {
+  background-color: var(--accent-color);
+  color: var(--primary-dark);
+  border-color: var(--accent-color);
+  transform: translateY(-50%) scale(1.05);
+}
+
+.prev-btn {
+  left: 20px;
+}
+
+.next-btn {
+  right: 20px;
+}
+
+/* Slider Indicators */
+.slider-dots {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;
+  display: flex;
+  gap: 10px;
+  background-color: rgba(15, 43, 92, 0.3);
+  padding: 6px 12px;
+  border-radius: 20px;
+  backdrop-filter: blur(4px);
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.5);
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  padding: 0;
+}
+
+.dot:hover {
+  background-color: rgba(255, 255, 255, 0.9);
+}
+
+.dot-active {
+  background-color: var(--accent-color);
+  width: 20px;
+  border-radius: 5px;
+}
+
+@media (max-width: 768px) {
+  .slider-container {
+    height: 250px;
+  }
+  .slider-btn {
+    width: 36px;
+    height: 36px;
+  }
+  .prev-btn {
+    left: 10px;
+  }
+  .next-btn {
+    right: 10px;
+  }
+}
+

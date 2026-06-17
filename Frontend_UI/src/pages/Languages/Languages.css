@@ -1,0 +1,124 @@
+/* Languages Page specific styles */
+
+.lang-program-card {
+  background-color: var(--white);
+  border-radius: 16px;
+  border: 1px solid var(--border-light);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  text-align: left;
+}
+
+.lang-header {
+  padding: 25px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  border-bottom: 1px solid rgba(0,0,0,0.05);
+  background-color: rgba(15, 43, 92, 0.01);
+}
+
+.lang-icon-wrapper {
+  background-color: rgba(15, 43, 92, 0.08);
+  color: var(--primary-color);
+  width: 50px;
+  height: 50px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.lang-title-block {
+  display: flex;
+  flex-direction: column;
+}
+
+.lang-header h4 {
+  font-family: 'Kantumruy Pro', sans-serif;
+  color: var(--primary-dark);
+  font-size: 16px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.lang-header h5 {
+  color: var(--text-muted);
+  font-size: 12px;
+  font-weight: 600;
+  margin: 4px 0 0 0;
+}
+
+.lang-body {
+  padding: 25px;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.lang-desc-kh {
+  font-family: 'Kantumruy Pro', sans-serif;
+  font-size: 13px;
+  color: var(--text-dark);
+}
+
+.lang-desc-en {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.lang-levels {
+  margin-top: 5px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.lang-levels strong {
+  font-size: 11px;
+  color: var(--primary-color);
+}
+
+.lang-levels ul {
+  list-style: none;
+  padding-left: 5px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.lang-levels li {
+  font-size: 12px;
+  color: var(--text-dark);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.lang-levels li::before {
+  content: '✓';
+  color: #38a169;
+  font-weight: 800;
+}
+
+.lang-footer {
+  padding: 20px 25px;
+  border-top: 1px solid rgba(0,0,0,0.05);
+  background-color: var(--bg-light);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.lang-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-align: left;
+}

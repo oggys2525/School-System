@@ -1,0 +1,92 @@
+/* Branches Page specific styles */
+
+.branch-card {
+  background-color: var(--white);
+  border-radius: 16px;
+  border: 1px solid var(--border-light);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  text-align: left;
+}
+
+.branch-card-header {
+  padding: 20px;
+  background-color: rgba(15, 43, 92, 0.02);
+  border-bottom: 1px solid rgba(0,0,0,0.05);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.branch-pin {
+  color: var(--accent-color);
+  margin-bottom: 8px;
+}
+
+.branch-card-header h4 {
+  font-family: 'Kantumruy Pro', sans-serif;
+  font-size: 14px;
+  color: var(--primary-dark);
+  font-weight: 700;
+  margin: 0;
+}
+
+.branch-card-header h5 {
+  font-size: 11px;
+  color: var(--text-muted);
+  font-weight: 600;
+  margin: 4px 0 0 0;
+}
+
+.branch-card-body {
+  padding: 20px;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.branch-addr-kh {
+  font-family: 'Kantumruy Pro', sans-serif;
+  font-size: 11.5px;
+  color: var(--text-dark);
+  line-height: 1.5;
+}
+
+.branch-addr-en {
+  font-size: 11px;
+  color: var(--text-muted);
+  line-height: 1.4;
+}
+
+.branch-contact {
+  border-top: 1px dashed rgba(0,0,0,0.08);
+  padding-top: 10px;
+  font-size: 11px;
+  color: var(--text-dark);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.branch-card-footer {
+  padding: 15px 20px;
+  border-top: 1px solid rgba(0,0,0,0.05);
+  background-color: var(--bg-light);
+  text-align: center;
+}
+
+.map-link-btn {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--primary-color);
+  display: inline-block;
+  transition: color 0.3s;
+}
+
+.map-link-btn:hover {
+  color: var(--accent-hover);
+}
